@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Landing Page</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <h2 class="logo">MyWeb</h2>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero">
+      <h1>Responsive HTML & CSS Website</h1>
+      <p>I design modern, clean, and fully responsive websites for businesses and individuals.</p>
+      <a href="#" class="btn">Get Started</a>
+    </div>
+  </header>
+
+  <section class="services" id="services">
+    <h2>My Services</h2>
+    <div class="service-box">
+      <div class="box">
+        <h3>Landing Page</h3>
+        <p>Beautiful single page websites to showcase your product or business.</p>
+      </div>
+      <div class="box">
+        <h3>Business Website</h3>
+        <p>Professional multi-page websites for companies and personal brands.</p>
+      </div>
+      <div class="box">
+        <h3>Responsive Design</h3>
+        <p>Websites that work perfectly on mobile, tablet, and desktop.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 MyWeb. All rights reserved.</p>
+  </footer>
+
+  <!-- Scroll to top button -->
+  <button id="topBtn" title="Go to top">↑</button>
+
+  <script>
+    const topBtn = document.getElementById("topBtn");
+    window.onscroll = function () {
+      if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+        topBtn.style.display = "block";
+      } else {
+        topBtn.style.display = "none";
+      }
+    };
+
+    topBtn.onclick = function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+  </script>
+</body>
+</html>
